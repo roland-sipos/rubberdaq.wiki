@@ -79,3 +79,5 @@ An example CPU pinning file for `np02-srv-001` looks similar to this:
 }
 ```
 
+### Measurements
+Choose an appropriate, high value for `--run_secs`, so you can look into and collect the metrics from uProf, PCM, OpMon to generate reports of the footprint of the application.
